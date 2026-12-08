@@ -166,3 +166,5 @@ online-secondhand-marketplace/
 The Online Second-Hand Marketplace provides a platform for users to publish second-hand products, communicate with other users, and report suspicious products.
 
 The application demonstrates the use of frontend development, backend programming, database management, asynchronous communication, and web security.
+
+LINK FOR VIDEO: https://drive.google.com/file/d/1gh8kBfJZnhi1CDhV1b_kGoJ55i8U9rAU/view?usp=sharing

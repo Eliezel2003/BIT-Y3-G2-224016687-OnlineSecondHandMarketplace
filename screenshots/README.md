@@ -1,0 +1,1 @@
+Add genuine screenshots captured from your running local application here before final submission. Suggested evidence: registration/login, dashboard, product listing and CRUD, messages, reports, admin moderation, and live search.
